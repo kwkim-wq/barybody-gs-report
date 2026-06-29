@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GS 매체별 성과 (2026년 5~6월)</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:'Apple SD Gothic Neo','Malgun Gothic',sans-serif; background:#f4f5f7; color:#222; line-height:1.5; padding:24px; }
+  .wrap { max-width:980px; margin:0 auto; }
+  header { background:#b10202; color:#fff; padding:28px 32px; border-radius:14px 14px 0 0; }
+  header h1 { font-size:24px; font-weight:800; }
+  header p { opacity:.85; margin-top:6px; font-size:14px; }
+  .body { background:#fff; padding:28px 32px; border-radius:0 0 14px 14px; box-shadow:0 2px 12px rgba(0,0,0,.06); }
+  .cards { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin:6px 0 28px; }
+  .card { background:#fafafa; border:1px solid #eee; border-radius:10px; padding:18px; text-align:center; }
+  .card .label { font-size:13px; color:#888; }
+  .card .num { font-size:23px; font-weight:800; color:#b10202; margin-top:6px; }
+  .card .sub { font-size:12px; color:#aaa; margin-top:4px; }
+  h2 { font-size:18px; font-weight:700; margin:30px 0 12px; padding-left:10px; border-left:4px solid #b10202; }
+  table { width:100%; border-collapse:collapse; font-size:13.5px; margin-bottom:8px; }
+  th, td { padding:9px 8px; text-align:right; border-bottom:1px solid #eee; }
+  th { background:#f3f3f3; font-weight:700; text-align:right; }
+  th:first-child, td:first-child { text-align:left; }
+  tbody tr:hover { background:#fcfafa; }
+  tr.total { font-weight:800; background:#faf0f0; }
+  tr.total td { border-top:2px solid #b10202; }
+  .media-tag { display:inline-block; padding:2px 8px; border-radius:5px; font-size:12px; font-weight:700; color:#fff; }
+  .mc { background:#b10202; } .tc { background:#e08600; } .ec { background:#888; }
+  .chart-row { display:grid; grid-template-columns:1fr 1fr; gap:24px; margin:8px 0 12px; }
+  .chart-box { background:#fafafa; border:1px solid #eee; border-radius:10px; padding:16px; }
+  .chart-box h3 { font-size:14px; color:#555; margin-bottom:10px; text-align:center; }
+  .insight { background:#fff8f8; border:1px solid #f0d8d8; border-radius:10px; padding:18px 20px; margin-top:24px; }
+  .insight h3 { color:#b10202; font-size:15px; margin-bottom:10px; }
+  .insight ul { margin-left:18px; font-size:14px; }
+  .insight li { margin:6px 0; }
+  .note { font-size:12px; color:#999; margin-top:20px; border-top:1px dashed #ddd; padding-top:12px; }
+  .pos { color:#1a7a3a; } .neg { color:#b10202; }
+  @media (max-width:640px){ .cards,.chart-row{grid-template-columns:1fr;} body{padding:12px;} header,.body{padding:20px;} }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>GS SHOP 매체별 성과 분석</h1>
+    <p>2026년 5~6월 · 정산 데이터 기준 (실제 거래 데이터, 직송 미포함)</p>
+  </header>
+  <div class="body">
+
+    <div class="cards">
+      <div class="card"><div class="label">총 매출 (고객결제)</div><div class="num">43,250,564원</div><div class="sub">5~6월 합계 · 796건</div></div>
+      <div class="card"><div class="label">총 마진 <small style="color:#bbb">(마케팅 전)</small></div><div class="num">13,418,752원</div><div class="sub">마케팅 차감 순마진 11,992,546원</div></div>
+      <div class="card"><div class="label">순마진율 <small style="color:#bbb">(마케팅 후)</small></div><div class="num">27.7%</div><div class="sub">5월 42.5% · 6월 24.5%</div></div>
+    </div>
+
+    <p style="font-size:13.5px;color:#666;">
+      <strong>매체 구분</strong> —
+      <span class="media-tag mc">MC</span> 모바일 커머스(GS SHOP 앱·모바일웹) ·
+      <span class="media-tag tc">TC</span> T커머스(TV 홈쇼핑) ·
+      <span class="media-tag ec">EC</span> 인터넷(PC GS SHOP)
+    </p>
+
+    <h2>📅 2026년 6월 (본격 판매 · 홈쇼핑 진출)</h2>
+    <table>
+      <thead><tr><th>매체</th><th>매출</th><th>정산금</th><th>채널수수료</th><th>원가</th><th>배송비</th><th>마진</th><th>건수</th><th>마진율</th></tr></thead>
+      <tbody>
+        <tr><td><span class="media-tag mc">MC</span> 모바일</td><td>30,015,535</td><td>20,896,160</td><td>9,119,375</td><td>10,193,675</td><td>1,815,000</td><td><strong>8,887,485</strong></td><td>550</td><td>29.6%</td></tr>
+        <tr><td><span class="media-tag tc">TC</span> TV</td><td>5,078,891</td><td>3,049,080</td><td>2,029,811</td><td>1,710,422</td><td>224,400</td><td><strong>1,114,258</strong></td><td>68</td><td class="neg">21.9%</td></tr>
+        <tr><td><span class="media-tag ec">EC</span> 온라인</td><td>308,450</td><td>201,230</td><td>107,220</td><td>98,669</td><td>19,800</td><td><strong>82,761</strong></td><td>6</td><td>26.8%</td></tr>
+        <tr class="total"><td>합계</td><td>35,402,876</td><td>24,146,470</td><td>11,256,406</td><td>12,002,766</td><td>2,059,200</td><td>10,084,504</td><td>624</td><td>28.5%</td></tr>
+      </tbody>
+    </table>
+    <p style="font-size:12px;color:#aaa;">단위: 원 / 건 · 마진은 마케팅비 차감 전</p>
+
+    <div class="chart-row">
+      <div class="chart-box"><h3>매체별 매출 비중 (6월)</h3><canvas id="revChart"></canvas></div>
+      <div class="chart-box"><h3>매체별 마진 & 마진율 (6월)</h3><canvas id="marginChart"></canvas></div>
+    </div>
+
+    <h2>💰 마케팅비 반영 순마진 (6월)</h2>
+    <p style="font-size:13.5px;color:#666;margin-bottom:12px;">위 마진에서 <strong>마케팅비(광고비)</strong>를 추가로 빼면 실제로 손에 남는 <strong>순마진</strong>입니다. 6월 마케팅비 총 <strong>1,426,206원</strong> 중 <strong>6/8 홈쇼핑 방송분(814,953원)은 전액 TC에 귀속</strong>하고, 나머지(모바일 광고)는 매체별 매출 비중으로 배분했습니다.</p>
+    <table>
+      <thead><tr><th>매체</th><th>매출</th><th>마케팅비</th><th>마진<br><small style="font-weight:400;color:#aaa">(마케팅 전)</small></th><th>순마진<br><small style="font-weight:400;color:#aaa">(마케팅 후)</small></th><th>순마진율</th></tr></thead>
+      <tbody>
+        <tr><td><span class="media-tag mc">MC</span> 모바일</td><td>30,015,535</td><td class="neg">−609,342</td><td>8,887,485</td><td><strong>8,278,143</strong></td><td>27.6%</td></tr>
+        <tr><td><span class="media-tag tc">TC</span> TV</td><td>5,078,891</td><td class="neg">−814,953</td><td>1,114,258</td><td><strong>299,305</strong></td><td class="neg">5.9%</td></tr>
+        <tr><td><span class="media-tag ec">EC</span> 온라인</td><td>308,450</td><td class="neg">−1,911</td><td>82,761</td><td><strong>80,850</strong></td><td>26.2%</td></tr>
+        <tr class="total"><td>합계</td><td>35,402,876</td><td>−1,426,206</td><td>10,084,504</td><td>8,658,298</td><td>24.5%</td></tr>
+      </tbody>
+    </table>
+    <p style="font-size:12px;color:#aaa;">단위: 원 · 순마진 = 정산금 − 원가 − 배송비 − 마케팅비 · <strong style="color:#b10202">6/8 홈쇼핑 광고비 81만원이 TC에 집중</strong>되어 TC 순마진율이 21.9%→5.9%로 급락</p>
+
+    <h2>📅 2026년 5월 (홈쇼핑 전 · 순수 모바일)</h2>
+    <table>
+      <thead><tr><th>매체</th><th>매출</th><th>정산금</th><th>채널수수료</th><th>원가</th><th>배송비</th><th>순마진<br><small style="font-weight:400;color:#aaa">(마케팅 0)</small></th><th>건수</th><th>마진율</th></tr></thead>
+      <tbody>
+        <tr><td><span class="media-tag mc">MC</span> 모바일</td><td>7,801,270</td><td>5,929,280</td><td>1,871,990</td><td>2,052,100</td><td>564,300</td><td><strong>3,312,880</strong></td><td>171</td><td>42.5%</td></tr>
+        <tr><td><span class="media-tag ec">EC</span> 온라인</td><td>46,418</td><td>34,300</td><td>12,118</td><td>9,632</td><td>3,300</td><td><strong>21,368</strong></td><td>1</td><td>46.0%</td></tr>
+        <tr class="total"><td>합계</td><td>7,847,688</td><td>5,963,580</td><td>1,884,108</td><td>2,061,732</td><td>567,600</td><td>3,334,248</td><td>172</td><td>42.5%</td></tr>
+      </tbody>
+    </table>
+    <p style="font-size:12px;color:#aaa;">단위: 원 / 건 · 5월은 TV홈쇼핑(TC) 방송이 없어 MC·EC만, 마케팅비 0원 → 순마진율 42.5%</p>
+
+    <p class="note">
+      ※ <strong>매출</strong>=고객결제액(쿠폰·할인 반영), <strong>정산금</strong>=협력사지급(실수령), <strong>채널수수료</strong>=매출−정산금(실제 데이터 기준).
+      마진=정산금−원가−배송비. 순마진=마진−마케팅비. 마케팅비는 6/8 홈쇼핑 방송분 전액 TC 귀속, 그 외 날짜는 매출 비중 배분.
+      정산 데이터(원주문일자 5/2~) 기준이며 직송(미정산)분은 미포함. · 작성: 2026-06-29
+    </p>
+  </div>
+</div>
+
+<script>
+const fmt = v => v.toLocaleString('ko-KR');
+new Chart(document.getElementById('revChart'), {
+  type:'doughnut',
+  data:{ labels:['MC 모바일','TC TV','EC 온라인'],
+    datasets:[{ data:[30015535,5078891,308450], backgroundColor:['#b10202','#e08600','#888'], borderWidth:2, borderColor:'#fff' }] },
+  options:{ plugins:{ legend:{position:'bottom'},
+    tooltip:{callbacks:{label:c=>c.label+': '+fmt(c.raw)+'원 ('+(c.raw/35402876*100).toFixed(1)+'%)'}} } }
+});
+new Chart(document.getElementById('marginChart'), {
+  data:{ labels:['MC','TC','EC'],
+    datasets:[
+      { type:'line', label:'마진율(%)', data:[29.6,21.9,26.8], borderColor:'#e08600', backgroundColor:'#e08600', yAxisID:'y1', tension:.3, pointRadius:6, pointHoverRadius:8, borderWidth:3, order:0, z:10 },
+      { type:'bar', label:'마진(원)', data:[8887485,1114258,82761], backgroundColor:'#b10202', yAxisID:'y', borderRadius:5, order:1 }
+    ] },
+  options:{ plugins:{ legend:{position:'bottom'},
+    tooltip:{callbacks:{label:c=>c.dataset.label+': '+(c.dataset.yAxisID==='y'?fmt(c.raw)+'원':c.raw+'%')}} },
+    scales:{ y:{position:'left',ticks:{callback:v=>fmt(v)}}, y1:{position:'right',min:0,max:50,grid:{drawOnChartArea:false},ticks:{callback:v=>v+'%'}} } }
+});
+</script>
+</body>
+</html>
